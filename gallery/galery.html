@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fashion Gallery</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+body{
+    background:#f7f7f7;
+    color:#333;
+}
+
+
+/* Header */
+
+.gallery-header{
+    background:linear-gradient(135deg,#8e3b6b,#d96c9b);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+
+.gallery-header h1{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+
+.gallery-header p{
+    font-size:18px;
+}
+
+
+
+/* Gallery */
+
+.gallery-section{
+
+    padding:50px 6%;
+
+}
+
+
+.gallery-container{
+
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:20px;
+
+}
+
+
+
+.gallery-card{
+
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+    position:relative;
+
+}
+
+
+
+.gallery-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+.gallery-card img{
+
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    cursor:pointer;
+
+}
+
+
+
+.gallery-info{
+
+    padding:15px;
+    text-align:center;
+
+}
+
+
+.gallery-info h3{
+
+    margin-bottom:10px;
+
+}
+
+
+
+.like-btn{
+
+    border:none;
+    background:#d96c9b;
+    color:white;
+    padding:8px 20px;
+    border-radius:20px;
+    cursor:pointer;
+
+}
+
+
+.like-btn.active{
+
+    background:#222;
+
+}
+
+
+
+/* Lightbox */
+
+.lightbox{
+
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.85);
+    justify-content:center;
+    align-items:center;
+    z-index:1000;
+
+}
+
+
+.lightbox img{
+
+    width:70%;
+    max-height:80vh;
+    object-fit:contain;
+    border-radius:15px;
+
+}
+
+
+
+.close-btn{
+
+    position:absolute;
+    top:30px;
+    right:40px;
+    font-size:40px;
+    color:white;
+    cursor:pointer;
+
+}
+
+
+
+/* Footer */
+
+.footer{
+
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:30px;
+
+}
+
+
+
+/* Responsive */
+
+
+@media(max-width:1100px){
+
+.gallery-container{
+
+grid-template-columns:repeat(3,1fr);
+
+}
+
+}
+
+
+
+@media(max-width:700px){
+
+
+.gallery-header h1{
+
+font-size:28px;
+
+}
+
+
+.gallery-container{
+
+grid-template-columns:repeat(2,1fr);
+
+gap:15px;
+
+}
+
+
+.gallery-card img{
+
+height:170px;
+
+}
+
+
+.lightbox img{
+
+width:90%;
+
+}
+
+}
+
+
+
+@media(max-width:450px){
+
+
+.gallery-container{
+
+grid-template-columns:1fr;
+
+}
+
+
+.gallery-card img{
+
+height:250px;
+
+}
+
+
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header class="gallery-header">
+
+<h1>Our Fashion Gallery</h1>
+
+<p>
+Explore our beautiful Ankara, Abaya and ladies fashion collections
+</p>
+
+</header>
+
+
+
+<section class="gallery-section">
+
+
+<div class="gallery-container">
+
+
+
+<!-- IMAGE CARDS -->
+
+
+<div class="gallery-card">
+<img src="../assets/001.png">
+<div class="gallery-info">
+<h3>Ankara Style</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+<div class="gallery-card">
+<img src="../assets/001.png">
+<div class="gallery-info">
+<h3>Elegant Abaya</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+<div class="gallery-card">
+<img src="../assets/001.png">
+<div class="gallery-info">
+<h3>Luxury Wear</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+
+<div class="gallery-card">
+<img src="../assets/001.png">
+<div class="gallery-info">
+<h3>Classic Design</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+
+<div class="gallery-card">
+<img src="../assets/001.png">
+<div class="gallery-info">
+<h3>Women Fashion</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+<div class="gallery-card">
+<img src="images/picture6.jpg">
+<div class="gallery-info">
+<h3>Modern Style</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+<div class="gallery-card">
+<img src="images/picture7.jpg">
+<div class="gallery-info">
+<h3>Beautiful Outfit</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+
+<div class="gallery-card">
+<img src="images/picture8.jpg">
+<div class="gallery-info">
+<h3>Fashion Trend</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+
+<div class="gallery-card">
+<img src="images/picture9.jpg">
+<div class="gallery-info">
+<h3>Premium Wear</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+
+<div class="gallery-card">
+<img src="images/picture10.jpg">
+<div class="gallery-info">
+<h3>New Collection</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+<div class="gallery-card">
+<img src="images/picture11.jpg">
+<div class="gallery-info">
+<h3>Fashion</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+<div class="gallery-card">
+<img src="images/picture12.jpg">
+<div class="gallery-info">
+<h3>Ankara</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+
+<div class="gallery-card">
+<img src="images/picture13.jpg">
+<div class="gallery-info">
+<h3>Abaya</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+<div class="gallery-card">
+<img src="images/picture14.jpg">
+<div class="gallery-info">
+<h3>Design</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+<div class="gallery-card">
+<img src="images/picture15.jpg">
+<div class="gallery-info">
+<h3>Style</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+<div class="gallery-card">
+<img src="images/picture16.jpg">
+<div class="gallery-info">
+<h3>Beauty</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+<div class="gallery-card">
+<img src="images/picture17.jpg">
+<div class="gallery-info">
+<h3>Classic</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+<div class="gallery-card">
+<img src="images/picture18.jpg">
+<div class="gallery-info">
+<h3>Elegant</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+
+<div class="gallery-card">
+<img src="images/picture19.jpg">
+<div class="gallery-info">
+<h3>Fashion</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+<div class="gallery-card">
+<img src="images/picture20.jpg">
+<div class="gallery-info">
+<h3>Collection</h3>
+<button class="like-btn">♡ Like</button>
+</div>
+</div>
+
+
+
+</div>
+
+</section>
+
+
+
+
+<!-- Lightbox -->
+
+<div class="lightbox">
+
+<span class="close-btn">&times;</span>
+
+<img src="">
+
+</div>
+
+
+
+
+<footer class="footer">
+
+<p>
+© Prïsçà PoraTechAssignmet 2026
+</p>
+
+</footer>
+
+
+
+
+<script>
+
+
+// Image popup
+
+const images = document.querySelectorAll(".gallery-card img");
+
+const lightbox = document.querySelector(".lightbox");
+
+const lightboxImage = document.querySelector(".lightbox img");
+
+const closeBtn = document.querySelector(".close-btn");
+
+
+
+images.forEach(image=>{
+
+
+image.onclick=function(){
+
+lightbox.style.display="flex";
+
+lightboxImage.src=this.src;
+
+}
+
+
+});
+
+
+
+closeBtn.onclick=function(){
+
+lightbox.style.display="none";
+
+}
+
+
+
+
+// Like button
+
+const buttons=document.querySelectorAll(".like-btn");
+
+
+buttons.forEach(button=>{
+
+
+button.onclick=function(){
+
+
+this.classList.toggle("active");
+
+
+if(this.classList.contains("active")){
+
+this.innerHTML="♥ Liked";
+
+}else{
+
+this.innerHTML="♡ Like";
+
+}
+
+
+}
+
+
+});
+
+
+
+</script>
+
+
+
+</body>
+</html>

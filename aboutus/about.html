@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Ladies Fashion Brand</title>
+    <style>
+
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f9f9f9;
+    color:#333;
+}
+
+.header{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url('../images/hero.jpg');
+    background-size:cover;
+    background-position:center;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+}
+
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    min-height:85vh;
+    padding:20px;
+}
+
+.hero-content{
+    max-width:800px;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.hero-btn{
+    display:inline-block;
+    background:#ff4f81;
+    color:white;
+    padding:15px 35px;
+    text-decoration:none;
+    border-radius:30px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.section-title h2{
+    font-size:2.2rem;
+}
+
+.about-section,
+.services-section,
+.mission-section,
+.why-section{
+    padding:80px 8%;
+}
+
+.about-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:15px;
+}
+
+.about-text p{
+    margin-top:15px;
+    line-height:1.9;
+}
+
+.mission-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.mission-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.services-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.service-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.service-card img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+}
+
+.service-card h3,
+.service-card p{
+    padding:15px;
+}
+
+.why-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.why-box{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.counter-section{
+    background:#ff4f81;
+    color:white;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    text-align:center;
+    padding:60px 8%;
+}
+
+.counter-box h2{
+    font-size:3rem;
+}
+
+.footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.copyright{
+    margin-top:15px;
+}
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero-content h1{
+        font-size:2rem;
+    }
+
+    .about-container{
+        grid-template-columns:1fr;
+    }
+}
+    </style>
+
+    <!-- <link rel="stylesheet" href="about.css"> -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section class="about-section">
+        <div class="section-title">
+            <h2>About Us</h2>
+        </div>
+
+        <div class="about-container">
+
+            <div class="about-image">
+                <img src="../assets/pic3.png" alt="Fashion Design " height="600px" width="">
+            </div>
+
+            <div class="about-text">
+                <h3>Who We Are</h3>
+
+                <p>
+                    Prïsçà Fashion House is a leading ladies fashion brand
+                    dedicated to creating elegant, stylish, and high-quality
+                    outfits for women of all ages.
+                </p>
+
+                <p>
+                    Our passion for fashion inspires us to design and sew
+                    beautiful Ankara outfits, luxurious Abayas, wedding gowns,
+                    office wears, casual wears, and custom-made clothing that
+                    perfectly suits our customers' tastes and lifestyles.
+                </p>
+
+                <p>
+                    Through creativity, innovation, and attention to detail,
+                    we transform fabrics into masterpieces that celebrate
+                    beauty, confidence, and culture.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="mission-section">
+
+        <div class="section-title">
+            <h2>Our Mission & Vision</h2>
+        </div>
+
+        <div class="mission-container">
+
+            <div class="mission-card">
+                <h3>Our Mission</h3>
+
+                <p>
+                    To provide premium-quality ladies fashion that combines
+                    creativity, comfort, elegance, and affordability while
+                    ensuring customer satisfaction.
+                </p>
+            </div>
+
+            <div class="mission-card">
+                <h3>Our Vision</h3>
+
+                <p>
+                    To become a globally recognized fashion brand known for
+                    excellence in sewing, fashion marketing, and customer
+                    experience.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="services-section">
+
+        <div class="section-title">
+            <h2>What We Offer</h2>
+        </div>
+
+        <div class="services-container">
+
+            <div class="service-card">
+                <img src="../assets/pic5.png" alt="Ankara">
+                <h3>Ankara Designs</h3>
+                <p>
+                    Beautiful and modern Ankara styles tailored to perfection.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <img src="../assets/003.png" alt="abayas">
+                <h3>Luxury Abayas</h3>
+                <p>
+                    Elegant Abayas crafted with quality fabrics and finishing.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <img src="../assets/pic15.png" alt="Fashion">
+                <h3>Fashion Marketing</h3>
+                <p>
+                    We market premium ladies fashion products to local and
+                    international customers.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="why-section">
+
+        <div class="section-title">
+            <h2>Why Choose Us?</h2>
+        </div>
+
+        <div class="why-container">
+
+            <div class="why-box">
+                <h3>Quality Fabrics</h3>
+                <p>We use premium fabrics for durability and comfort.</p>
+            </div>
+
+            <div class="why-box">
+                <h3>Professional Tailoring</h3>
+                <p>Expert craftsmanship and attention to every detail.</p>
+            </div>
+
+            <div class="why-box">
+                <h3>Affordable Prices</h3>
+                <p>Luxury fashion at competitive prices.</p>
+            </div>
+
+            <div class="why-box">
+                <h3>Fast Delivery</h3>
+                <p>Reliable and timely delivery services.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="counter-section">
+
+        <div class="counter-box">
+            <h2 class="counter" data-target="500">0</h2>
+            <p>Happy Clients</p>
+        </div>
+
+        <div class="counter-box">
+            <h2 class="counter" data-target="350">0</h2>
+            <p>Completed Orders</p>
+        </div>
+
+        <div class="counter-box">
+            <h2 class="counter" data-target="100">0</h2>
+            <p>Fashion Collections</p>
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <h3>Prïsçà Fashion House</h3>
+
+        <p>
+            Sewing elegance, confidence, and beauty into every outfit.
+        </p>
+
+        <p class="copyright">
+            © Prïsçà PoraTechAssignmet 2026
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
